@@ -227,26 +227,26 @@
             </div>
           </div>
 
-          <!-- 대표 앱 3: 수학 뉴스룸 -->
+          <!-- 대표 앱 4: 달리 카트 -->
           <div class="rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20 p-4 sm:p-5 shadow-glow flex flex-col gap-3.5">
             <div class="flex items-center gap-3.5">
-              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-rose-400 flex items-center justify-center text-2xl shadow-inner shrink-0">
-                📐
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-fuchsia-400 to-violet-500 flex items-center justify-center text-2xl shadow-inner shrink-0">
+                🏎️
               </div>
               <div class="min-w-0 flex-1">
-                <span class="inline-block px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-200 text-[10px] font-bold mb-0.5">
+                <span class="inline-block px-2 py-0.5 rounded-full bg-fuchsia-400/20 text-fuchsia-200 text-[10px] font-bold mb-0.5">
                   ★ 대표 운영 앱
                 </span>
                 <h2 class="text-base sm:text-lg font-bold text-white leading-tight truncate">
-                  수학 뉴스룸
+                  달리 카트
                 </h2>
-                <p class="text-[11px] text-indigo-200/90 truncate">Math Newsroom</p>
+                <p class="text-[11px] text-indigo-200/90 truncate">Dalli Kart</p>
               </div>
             </div>
 
             <div class="flex items-center gap-2">
               <a
-                href="https://math-newsroom.dreamweeds.chatgpt.site"
+                href="https://dalli-kart.dreamweeds.chatgpt.site/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white text-slate-900 hover:bg-indigo-50 active:scale-95 font-bold text-xs sm:text-sm shadow-md transition-all"
@@ -258,7 +258,7 @@
               </a>
               <button
                 type="button"
-                onclick="openQrModal('수학 뉴스룸', 'https://math-newsroom.dreamweeds.chatgpt.site')"
+                onclick="openQrModal('달리 카트', 'https://dalli-kart.dreamweeds.chatgpt.site/')"
                 class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
                 title="수업용 QR 코드 띄우기"
               >
@@ -643,6 +643,7 @@
               <option value="AI · 디지털 윤리">AI · 디지털 윤리</option>
               <option value="수업 도구">수업 도구</option>
               <option value="학습 활동">학습 활동</option>
+              <option value="학습 게임">학습 게임</option>
               <option value="학급 경영">학급 경영</option>
             </select>
           </div>
@@ -783,10 +784,10 @@
 
   <!-- ==================== 자바스크립트 로직 ==================== -->
   <script>
-    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v4';
+    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v5';
     const THEME_KEY = 'daeje_jwj_theme';
 
-    // 기본 제공 앱 데이터 (대표 앱: 교실 AI 윤리 학습실, AI 교육 뉴스 브리핑, 수학 뉴스룸 + 수업 도구 4종)
+    // 기본 제공 앱 데이터 (대표 앱: 교실 AI 윤리 학습실, AI 교육 뉴스 브리핑, 수학 뉴스룸, 달리 카트 + 수업 도구 4종)
     const DEFAULT_APPS = [
       {
         id: 'app-classroom-ai-ethics',
@@ -823,6 +824,18 @@
         status: 'live',
         featured: true,
         tags: ['수학뉴스', '수학교육', '탐구활동']
+      },
+      {
+        id: 'app-dalli-kart',
+        title: '달리 카트',
+        subtitle: 'Dalli Kart',
+        url: 'https://dalli-kart.dreamweeds.chatgpt.site/',
+        category: '학습 게임',
+        description: '교실 수업이나 쉬는 시간에 학생들과 함께 신나게 즐길 수 있는 웹 기반 카트 레이싱 게임입니다.',
+        icon: '🏎️',
+        status: 'live',
+        featured: true,
+        tags: ['레이싱게임', '학습게임', '교실활동']
       },
       {
         id: 'app-class-board',
@@ -871,10 +884,22 @@
         status: 'live',
         featured: false,
         tags: ['프롬프트', '질문생성', 'AI리터러시']
+      },
+      {
+        id: 'app-dalli-kart',
+        title: '달리 카트',
+        subtitle: 'Dalli Kart',
+        url: 'https://dalli-kart.dreamweeds.chatgpt.site/',
+        category: '학습 게임',
+        description: '교실에서 친구들과 함께 신나게 즐길 수 있는 웹 기반 카트 레이싱 게임입니다. 별도 설치 없이 바로 플레이할 수 있습니다.',
+        icon: '🏎️',
+        status: 'live',
+        featured: false,
+        tags: ['레이싱', '웹게임', '교실활동']
       }
     ];
 
-    const CATEGORIES = ['전체', 'AI · 디지털 윤리', '수업 도구', '학습 활동', '학급 경영'];
+    const CATEGORIES = ['전체', 'AI · 디지털 윤리', '수업 도구', '학습 활동', '학습 게임', '학급 경영'];
 
     // 애플리케이션 상태
     let apps = [];
