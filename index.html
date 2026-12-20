@@ -273,6 +273,185 @@
       </div>
     </section>
 
+    <!-- 1-2. 수업 도구 전용 섹션 (모바일 1열 / PC 2열) -->
+    <section id="teaching-tools" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 tracking-wide">
+            CLASSROOM TOOLS
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-0.5">
+            수업 도구
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+          교실 수업과 모둠 활동에 바로 열어 쓰는 웹 도구 모음입니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 카드 1: 우리 반 생각 나눔 보드 -->
+        <article class="flex flex-col justify-between rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-soft hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 text-2xl flex items-center justify-center shrink-0">
+              📝
+            </div>
+            <div class="space-y-1.5 min-w-0">
+              <h3 class="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                우리 반 생각 나눔 보드
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                수업 소감과 학급 회의 의견을 익명 포스트잇으로 모으고, 공유 화이트보드에서 함께 살펴봅니다. 학생은 QR로 참여할 수 있습니다.
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+            <a
+              href="https://class-thought-board.dreamweeds.chatgpt.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <span>앱 열기</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              onclick="openQrModal('우리 반 생각 나눔 보드', 'https://class-thought-board.dreamweeds.chatgpt.site/')"
+              title="QR 코드 보기"
+              class="p-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- 카드 2: 디지털 문해력 팩트체크 -->
+        <article class="flex flex-col justify-between rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-soft hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 dark:bg-sky-950/60 text-2xl flex items-center justify-center shrink-0">
+              🔎
+            </div>
+            <div class="space-y-1.5 min-w-0">
+              <h3 class="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                디지털 문해력 팩트체크
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                모둠별로 가상 뉴스 사례 6개의 출처와 근거를 비교하고, 무엇을 믿을 수 있는지 판단한 이유를 설명합니다.
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+            <a
+              href="https://digital-literacy-factcheck.dreamweeds.chatgpt.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <span>앱 열기</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              onclick="openQrModal('디지털 문해력 팩트체크', 'https://digital-literacy-factcheck.dreamweeds.chatgpt.site/')"
+              title="QR 코드 보기"
+              class="p-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- 카드 3: 스마트 모둠 활동 타이머 -->
+        <article class="flex flex-col justify-between rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-soft hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 dark:bg-amber-950/60 text-2xl flex items-center justify-center shrink-0">
+              ⏱️
+            </div>
+            <div class="space-y-1.5 min-w-0">
+              <h3 class="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                스마트 모둠 활동 타이머
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                토의와 발표 시간을 따로 설정하고, 교실 큰 화면과 알림음으로 남은 시간을 안내합니다.
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+            <a
+              href="https://smart-group-timer.dreamweeds.chatgpt.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <span>앱 열기</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              onclick="openQrModal('스마트 모둠 활동 타이머', 'https://smart-group-timer.dreamweeds.chatgpt.site/')"
+              title="QR 코드 보기"
+              class="p-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- 카드 4: 생각을 여는 프롬프트 연습실 -->
+        <article class="flex flex-col justify-between rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-soft hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-2xl flex items-center justify-center shrink-0">
+              💬
+            </div>
+            <div class="space-y-1.5 min-w-0">
+              <h3 class="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                생각을 여는 프롬프트 연습실
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                질문을 먼저 쓰고 조건을 더해 고친 뒤, 모의 AI 답변의 근거를 확인하는 단계별 미션입니다.
+              </p>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+            <a
+              href="https://prompt-thinking-lab.dreamweeds.chatgpt.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <span>앱 열기</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              onclick="openQrModal('생각을 여는 프롬프트 연습실', 'https://prompt-thinking-lab.dreamweeds.chatgpt.site/')"
+              title="QR 코드 보기"
+              class="p-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+              </svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- 2. 검색 및 카테고리 필터 바 -->
     <section class="flex flex-col md:flex-row md:items-center justify-between gap-4">
       <!-- 카테고리 필터 버튼 목록 -->
@@ -604,10 +783,10 @@
 
   <!-- ==================== 자바스크립트 로직 ==================== -->
   <script>
-    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v3';
+    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v4';
     const THEME_KEY = 'daeje_jwj_theme';
 
-    // 기본 제공 앱 데이터 (대표 앱: 교실 AI 윤리 학습실, AI 교육 뉴스 브리핑, 수학 뉴스룸 + 확장 가능한 수업 앱 템플릿)
+    // 기본 제공 앱 데이터 (대표 앱: 교실 AI 윤리 학습실, AI 교육 뉴스 브리핑, 수학 뉴스룸 + 수업 도구 4종)
     const DEFAULT_APPS = [
       {
         id: 'app-classroom-ai-ethics',
@@ -646,64 +825,52 @@
         tags: ['수학뉴스', '수학교육', '탐구활동']
       },
       {
-        id: 'app-ai-education-news',
-        title: 'AI 교육 뉴스 브리핑',
-        subtitle: 'AI Education News',
-        url: 'https://ai-education-news-public.dreamweeds.chatgpt.site',
-        category: 'AI · 디지털 윤리',
-        description: '최신 인공지능 교육 동향과 에듀테크 소식을 학생·교사가 쉽고 빠르게 살펴볼 수 있도록 모아 제공하는 AI 교육 뉴스 앱입니다.',
-        icon: '📰',
+        id: 'app-class-board',
+        title: '우리 반 생각 나눔 보드',
+        subtitle: 'Class Thought Board',
+        url: 'https://class-thought-board.dreamweeds.chatgpt.site/',
+        category: '수업 도구',
+        description: '수업 소감과 학급 회의 의견을 익명 포스트잇으로 모으고, 공유 화이트보드에서 함께 살펴봅니다. 학생은 QR로 참여할 수 있습니다.',
+        icon: '📝',
         status: 'live',
-        featured: true,
-        tags: ['AI교육', '에듀테크', '뉴스브리핑']
-      },
-      {
-        id: 'app-prompt-lab',
-        title: '생각을 여는 프롬프트 연습실',
-        subtitle: 'Prompt Craft Studio',
-        url: '',
-        category: 'AI · 디지털 윤리',
-        description: '인공지능에게 명확하고 논리적으로 질문하는 방법을 단계별 미션으로 연습하는 수업용 웹 앱입니다. (링크 연결 예정)',
-        icon: '💬',
-        status: 'soon',
         featured: false,
-        tags: ['프롬프트', '질문생성', 'AI리터러시']
+        tags: ['학급회의', '소감나눔', 'QR참여']
       },
       {
         id: 'app-fact-check',
         title: '디지털 문해력 팩트체크',
-        subtitle: 'Media Literacy Quiz',
-        url: '',
-        category: '학습 활동',
-        description: '뉴스와 온라인 정보의 진위를 판별하고 비판적 사고력을 키우는 모둠별 퀴즈 활동 앱입니다. (링크 연결 예정)',
+        subtitle: 'Digital Literacy Factcheck',
+        url: 'https://digital-literacy-factcheck.dreamweeds.chatgpt.site/',
+        category: '수업 도구',
+        description: '모둠별로 가상 뉴스 사례 6개의 출처와 근거를 비교하고, 무엇을 믿을 수 있는지 판단한 이유를 설명합니다.',
         icon: '🔎',
-        status: 'soon',
+        status: 'live',
         featured: false,
-        tags: ['미디어리터러시', '비판적사고', '퀴즈']
+        tags: ['미디어리터러시', '팩트체크', '모둠활동']
       },
       {
         id: 'app-class-timer',
         title: '스마트 모둠 활동 타이머',
-        subtitle: 'Classroom Focus Timer',
-        url: '',
+        subtitle: 'Smart Group Timer',
+        url: 'https://smart-group-timer.dreamweeds.chatgpt.site/',
         category: '수업 도구',
-        description: '모둠 토의와 발표 시간을 직관적인 시각 타이머와 알림음으로 관리하는 교실 전용 도구입니다. (링크 연결 예정)',
+        description: '토의와 발표 시간을 따로 설정하고, 교실 큰 화면과 알림음으로 남은 시간을 안내합니다.',
         icon: '⏱️',
-        status: 'soon',
+        status: 'live',
         featured: false,
         tags: ['타이머', '모둠활동', '수업진행']
       },
       {
-        id: 'app-class-board',
-        title: '우리 반 생각 나눔 보드',
-        subtitle: 'Class Reflection Board',
-        url: '',
-        category: '학급 경영',
-        description: '수업 마무리 소감이나 학급 회의 의견을 실시간 포스트잇 형태로 모아보는 소통 공간입니다. (링크 연결 예정)',
-        icon: '📝',
-        status: 'soon',
+        id: 'app-prompt-lab',
+        title: '생각을 여는 프롬프트 연습실',
+        subtitle: 'Prompt Thinking Lab',
+        url: 'https://prompt-thinking-lab.dreamweeds.chatgpt.site/',
+        category: '수업 도구',
+        description: '질문을 먼저 쓰고 조건을 더해 고친 뒤, 모의 AI 답변의 근거를 확인하는 단계별 미션입니다.',
+        icon: '💬',
+        status: 'live',
         featured: false,
-        tags: ['학급회의', '소감나눔', '소통']
+        tags: ['프롬프트', '질문생성', 'AI리터러시']
       }
     ];
 
