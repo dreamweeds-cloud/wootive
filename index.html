@@ -870,10 +870,10 @@
 
   <!-- ==================== 자바스크립트 로직 ==================== -->
   <script>
-    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v7';
+    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v8';
     const THEME_KEY = 'daeje_jwj_theme';
 
-    // 기본 제공 앱 데이터 (대표 앱 5종 + 수업 도구 4종)
+    // 기본 제공 앱 데이터 (대표 앱 5종 + 수업 도구 5종)
     const DEFAULT_APPS = [
       {
         id: 'app-classroom-ai-ethics',
@@ -934,6 +934,18 @@
         status: 'live',
         featured: true,
         tags: ['수업준비', '교사도구', '스튜디오']
+      },
+      {
+        id: 'app-pinball-pop',
+        title: '핀볼뽑기',
+        subtitle: 'Pinball Pop',
+        url: 'https://pinball-pop.dreamweeds.chatgpt.site/',
+        category: '수업 도구',
+        description: '핀볼이 튕기며 내려오는 재미있는 연출로 발표자, 모둠 순서, 당번 등을 공정하고 흥미진진하게 뽑는 교실 추첨 앱입니다.',
+        icon: '🎯',
+        status: 'live',
+        featured: false,
+        tags: ['핀볼뽑기', '발표자추첨', '수업도구']
       },
       {
         id: 'app-class-board',
