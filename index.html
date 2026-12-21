@@ -101,7 +101,7 @@
   <!-- ==================== 메인 콘텐츠 영역 ==================== -->
   <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
 
-    <!-- 1. 히어로 & 대표 앱(교실 AI 윤리) 스포트라이트 섹션 -->
+    <!-- 1. 히어로 & 대표 앱 스포트라이트 섹션 -->
     <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl">
       <!-- 배경 장식용 은은한 그라데이션 원 -->
       <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-indigo-500/20 blur-3xl"></div>
@@ -139,7 +139,7 @@
           </div>
         </div>
 
-        <!-- 우측 대표 추천 앱 목록 (운영 중인 핵심 앱 4종) -->
+        <!-- 우측 대표 추천 앱 목록 (운영 중인 핵심 앱 5종) -->
         <div class="lg:col-span-5 space-y-3">
           <!-- 대표 앱 1: 교실 AI 윤리 학습실 -->
           <div class="rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20 p-4 sm:p-5 shadow-glow flex flex-col gap-3.5">
@@ -302,6 +302,49 @@
               <button
                 type="button"
                 onclick="openQrModal('달리 카트', 'https://dalli-kart.dreamweeds.chatgpt.site/')"
+                class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
+                title="수업용 QR 코드 띄우기"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+                </svg>
+                <span>QR</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 대표 앱 5: 교사 수업 준비 스튜디오 -->
+          <div class="rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20 p-4 sm:p-5 shadow-glow flex flex-col gap-3.5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-500 flex items-center justify-center text-2xl shadow-inner shrink-0">
+                🧰
+              </div>
+              <div class="min-w-0 flex-1">
+                <span class="inline-block px-2 py-0.5 rounded-full bg-teal-400/20 text-teal-200 text-[10px] font-bold mb-0.5">
+                  ★ 대표 운영 앱
+                </span>
+                <h2 class="text-base sm:text-lg font-bold text-white leading-tight truncate">
+                  교사 수업 준비 스튜디오
+                </h2>
+                <p class="text-[11px] text-indigo-200/90 truncate">Teacher Ready Studio</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <a
+                href="https://teacher-ready-studio.dreamweeds.chatgpt.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white text-slate-900 hover:bg-indigo-50 active:scale-95 font-bold text-xs sm:text-sm shadow-md transition-all"
+              >
+                <span>앱 실행하기</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                </svg>
+              </a>
+              <button
+                type="button"
+                onclick="openQrModal('교사 수업 준비 스튜디오', 'https://teacher-ready-studio.dreamweeds.chatgpt.site/')"
                 class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
                 title="수업용 QR 코드 띄우기"
               >
@@ -827,10 +870,10 @@
 
   <!-- ==================== 자바스크립트 로직 ==================== -->
   <script>
-    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v6';
+    const STORAGE_KEY = 'daeje_jwj_teacher_apps_v7';
     const THEME_KEY = 'daeje_jwj_theme';
 
-    // 기본 제공 앱 데이터 (대표 앱: 교실 AI 윤리 학습실, AI 교육 뉴스 브리핑, 수학 뉴스룸, 달리 카트 + 수업 도구 4종)
+    // 기본 제공 앱 데이터 (대표 앱 5종 + 수업 도구 4종)
     const DEFAULT_APPS = [
       {
         id: 'app-classroom-ai-ethics',
@@ -879,6 +922,18 @@
         status: 'live',
         featured: true,
         tags: ['레이싱게임', '학습게임', '교실활동']
+      },
+      {
+        id: 'app-teacher-ready-studio',
+        title: '교사 수업 준비 스튜디오',
+        subtitle: 'Teacher Ready Studio',
+        url: 'https://teacher-ready-studio.dreamweeds.chatgpt.site/',
+        category: '수업 도구',
+        description: '수업 설계부터 활동 자료 준비까지 교사의 수업 준비 과정을 빠르고 체계적으로 도와주는 스마트 스튜디오 앱입니다.',
+        icon: '🧰',
+        status: 'live',
+        featured: true,
+        tags: ['수업준비', '교사도구', '스튜디오']
       },
       {
         id: 'app-class-board',
